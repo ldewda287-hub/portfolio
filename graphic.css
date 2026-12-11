@@ -56,7 +56,7 @@ html{
     align-items: center;
     
     inset: 0;
-    background: #e9e6e1
+    background: #fffaf2
   
 }
 
@@ -72,7 +72,7 @@ html{
     flex-direction: column;
     overflow-y: auto;
     padding-left: 20px;
-    background-color: #e9e6e1;
+    background-color: #fffaf2;
     backdrop-filter: blur(6px);
     -ms-overflow-style: none;
     width: 10%;
@@ -101,7 +101,7 @@ html{
      align-items: center;
      padding: 30px;;
       position: fixed;
-      background-color: #e9e6e1;
+      background-color: #fffaf2;
       position: fixed;
   top: 0;
  
@@ -495,7 +495,7 @@ html{
 
     width:100%;
    padding-top: 20px;
-    background:#e9e6e1;
+    background:#fffaf2;
     overflow:hidden;
 
 }
@@ -1191,7 +1191,7 @@ justify-content:center;
     padding: 50px 190px;
     overflow:hidden;
     position:relative;
-    background: #e9e6e1;
+    background: #fffaf2;
 }
 
 .srv-heading{
@@ -1860,7 +1860,7 @@ font-size:28px;
 .faq-section{
 
     width:100%;
-    background:#e9e6e1;
+    background:#fffaf2;
     padding:50px 8% 320px 8%;
 
 }
@@ -2499,7 +2499,7 @@ font-size:28px;
     text-align:center;
     position: absolute;
     top: -275px;
-    border: 5px solid #e9e6e1;
+    border: 5px solid #fffaf2;
 }
 
 .clz-title{
@@ -2619,7 +2619,7 @@ font-size:28px;
     background:#71b836;
 } */
 .ds-brand-slider-section{
-background-color: #e9e6e1;
+background-color: #fffaf2;
 
 }
 
@@ -2718,7 +2718,7 @@ body {
     gap:    100PX;
     flex-wrap: wrap;
     justify-content: center;
-    background: #e9e6e1;
+    background: #fffaf2;
     backdrop-filter: blur(6px);
     padding: 50px 60px;
     margin: 0px 100px;
@@ -2738,13 +2738,13 @@ body {
   border: 1px solid #222;
 
   transition: all 0.3s ease;
-  color: #e9e6e1;
+  color: #fffaf2;
 }
 
 /* HOVER EFFECT */
 .gd-stat-box:hover {
   transform: translateY(-8px);
-  border: 1px solid #e9e6e1;
+  border: 1px solid #fffaf2;
 }
 
 /* NUMBER */
@@ -3832,7 +3832,7 @@ body {
         linear-gradient(
             90deg,
             transparent,
-            #e9e6e1,
+            #fffaf2,
             transparent
         );
 
@@ -3910,7 +3910,7 @@ body {
 
     border-radius:18px;
 text-align: center;
-    background:#e9e6e1;
+    background:#fffaf2;
 
     box-shadow:
         0 25px 70px
@@ -3925,7 +3925,7 @@ text-align: center;
 
 .lk-drag-video-card:hover{
 
-    border-color:#e9e6e1;
+    border-color:#fffaf2;
 
     transform:
         translateY(-8px);
@@ -4086,7 +4086,7 @@ text-align: center;
     padding:
         20px 15px;
 
-    background: #e9e6e1
+    background: #fffaf2
            margin-top: 40px;
 
 }
